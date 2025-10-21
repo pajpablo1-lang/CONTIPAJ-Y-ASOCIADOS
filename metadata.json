@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Inventario Kardex",
+  "description": "Una aplicación web moderna para gestionar inventarios utilizando el método Kardex. Realice un seguimiento de las compras, las ventas y calcule el valor del inventario utilizando el método del costo promedio ponderado.",
+  "requestFramePermissions": []
+}
